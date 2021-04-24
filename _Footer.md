@@ -1,0 +1,1 @@
+[代码理解](https://github.com/little-game-and-simple-software/radomPassword/wiki/%E4%BB%A3%E7%A0%81%E7%90%86%E8%A7%A3)
